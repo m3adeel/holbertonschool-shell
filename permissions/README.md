@@ -16,3 +16,4 @@ This directory contains Bash scripts for managing Linux users and permissions.
 9-John_Doe: sets the mode of the file hello to -rwxr-x-wx
 10-mirror_permissions: sets the mode of the file hello the same as the mode of olleh
 11-directories_permissions: adds execute permission to all subdirectories of the current directory for owner, group and others
+12-directory_permissions: creates the directory my_dir with permissions 751 in the working directory
