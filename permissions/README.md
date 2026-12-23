@@ -18,3 +18,4 @@ This directory contains Bash scripts for managing Linux users and permissions.
 11-directories_permissions: adds execute permission to all subdirectories of the current directory for owner, group and others
 12-directory_permissions: creates the directory my_dir with permissions 751 in the working directory
 13-change_group: changes the group owner of the file hello to school
+14-change_owner_and_group: changes the owner to vincent and the group to staff for all files and directories in the working directory
