@@ -1,7 +1,9 @@
 # Permissions
 
-This directory contains scripts for managing Linux users and file permissions.
+This directory contains Bash scripts for managing Linux users and permissions.
 
 ## Scripts
 
 - 0-iam_betty: Switches the current user to betty.
+- 1-who_am_i: Prints the effective username of the current user.
+- 2-groups: Prints all groups the current user belongs to.
