@@ -14,3 +14,4 @@ This directory contains Bash scripts for managing Linux users and permissions.
 7-everybody: adds execute permission to owner, group and others on the file hello
 8-James_Bond: gives no permissions to owner and group, and all permissions to others, on the file hello
 9-John_Doe: sets the mode of the file hello to -rwxr-x-wx
+10-mirror_permissions: sets the mode of the file hello the same as the mode of olleh
