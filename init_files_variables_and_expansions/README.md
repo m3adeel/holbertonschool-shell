@@ -2,3 +2,4 @@
 1-hello_you: prints hello followed by the current user
 2-path: adds /action to the end of the PATH
 3-paths: counts the number of directories in the PATH
+4-global_variables: lists environment variables
