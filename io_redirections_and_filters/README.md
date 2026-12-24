@@ -26,3 +26,4 @@
 23-empty_casks: finds all empty files and directories in the current directory and its sub-directories
 24-gifs: lists all .gif files without their extensions, sorted case-insensitively
 25-acrostic: decodes acrostics that use the first letter of each line
+26-the_biggest_fan: displays the 11 hosts or IP addresses which did the most requests
